@@ -1,0 +1,36 @@
+
+h2{
+    text-align: center;
+    font-style: italic;
+    font-size: xx-large;
+    padding: 5px;
+  }
+.about {
+    padding: 30px;
+    text-align: center;
+    background-color: rgb(235, 233, 212);
+  }
+  
+  .about h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    
+  }
+  
+  .about p {
+    max-width: 700px;
+    margin: 0 auto 15px auto;
+    color: #555;
+    line-height: 1.6;
+  }
+  
+  .about ul {
+    list-style: none;
+    margin-top: 20px;
+    padding: 0;
+  }
+  
+  .about li {
+    margin: 8px 0;
+    color: #333;
+  }

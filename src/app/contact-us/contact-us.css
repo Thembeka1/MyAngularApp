@@ -1,0 +1,125 @@
+.contact-section{
+    padding: 70px;
+    background: rgb(235, 233, 212);
+  }
+  
+  .contact-title{
+    text-align: center;
+    font-size: 2.7rem;
+    color: #060606;
+    margin-bottom: 50px;
+    font-weight: bold;
+  }
+  
+  .contact-wrapper{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+  }
+  
+  /* LEFT SIDE */
+  .contact-info{
+    background: rgb(247, 245, 245);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  }
+  
+  .contact-info h3{
+    font-size: 2rem;
+    color: #4b2e2e;
+    margin-bottom: 20px;
+  }
+  
+  .contact-text{
+    color: #090909;
+    line-height: 1.8;
+    margin-bottom: 30px;
+  }
+  
+  .info-box{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  
+  .info-item{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    background: rgb(235, 233, 212);
+    padding: 15px;
+    border-radius: 12px;
+    transition: 0.3s;
+  }
+  
+  .info-item:hover{
+    transform: translateX(5px);
+  }
+  
+  .info-item span{
+    font-size: 1.3rem;
+  }
+  
+  .quote{
+    margin-top: 30px;
+    background: linear-gradient(to right, #C97C5D , #f2ddd2);
+    padding: 20px;
+    border-radius: 15px;
+    font-style: italic;
+    color: #4b2e2e;
+    text-align: center;
+  }
+  
+  /* RIGHT SIDE */
+  .contact-form{
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  }
+  
+  .input-group{
+    margin-bottom: 20px;
+  }
+  
+  .input-group input,
+  .input-group textarea{
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+  }
+  
+  .input-group input:focus,
+  .input-group textarea:focus{
+    border-color: #c89b84;
+    box-shadow: 0 0 8px rgba(200,155,132,0.3);
+  }
+  
+  button{
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: #c89b84;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  button:hover{
+    background: #b07f67;
+  }
+  
+  /* RESPONSIVE */
+  @media(max-width: 900px){
+    .contact-wrapper{
+      grid-template-columns: 1fr;
+    }
+  }
